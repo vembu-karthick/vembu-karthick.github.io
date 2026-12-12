@@ -3,148 +3,565 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vembu Karthick - Heisenberg Edition</title>
+  <meta name="description" content="Vembu Karthick is a backend engineer working with Go and Python on payment, storage, data and workflow systems.">
+  <meta name="author" content="Vembu Karthick T">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#060b08">
+  <link rel="canonical" href="https://vembu-karthick.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vembu Karthick">
+  <meta property="og:title" content="Vembu Karthick | Backend Engineer">
+  <meta property="og:description" content="Backend engineer building payment, storage, data and workflow systems in Go and Python.">
+  <meta property="og:url" content="https://vembu-karthick.github.io/">
+  <meta property="og:image" content="https://vembu-karthick.github.io/resources/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vembu Karthick — Backend Engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vembu Karthick | Backend Engineer">
+  <meta name="twitter:description" content="Backend engineer building payment, storage, data and workflow systems in Go and Python.">
+  <meta name="twitter:image" content="https://vembu-karthick.github.io/resources/og-cover.jpg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Vembu Karthick T",
+      "url": "https://vembu-karthick.github.io/",
+      "jobTitle": "Backend Engineer",
+      "sameAs": [
+        "https://github.com/vembu-karthick",
+        "https://www.linkedin.com/in/vembu-karthick",
+        "https://leetcode.com/u/vembu_karthick/"
+      ],
+      "knowsAbout": ["Go", "Python", "Distributed Systems", "Payments", "Cloud Storage", "AWS"]
+    }
+  </script>
+  <title>Vembu Karthick | Backend Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="resources/heisenberg_icon_color.png" style="width: 40px; height: 40px; border-radius: 50%;">
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="enhancements.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="resources/heisenberg_icon_color_square.png">
+  <noscript>
+    <style>
+      .terminal-output .input-line { display: none; }
+      .noscript-note { display: block !important; }
+    </style>
+  </noscript>
 </head>
-<body>
-  <!-- Terminal Intro -->
-  <div class="terminal-container" id="terminalContainer">
-    <div class="terminal-output" id="terminalOutput">
+<body class="intro-active">
+  <div class="lab-progress" aria-hidden="true"><span id="labProgress"></span></div>
+  <div class="crt" aria-hidden="true"></div>
+
+  <div class="chem-layer" aria-hidden="true">
+    <span style="--x: 7%;  --drift: 26px;  --duration: 64s; --delay: -6s;  --size: 0.85rem">&lt;/&gt;</span>
+    <span style="--x: 19%; --drift: -20px; --duration: 78s; --delay: -31s; --size: 0.7rem">Br</span>
+    <span style="--x: 30%; --drift: 16px;  --duration: 54s; --delay: -44s; --size: 0.95rem">{ }</span>
+    <span style="--x: 44%; --drift: -28px; --duration: 71s; --delay: -17s; --size: 0.68rem">01</span>
+    <span style="--x: 56%; --drift: 22px;  --duration: 49s; --delay: -38s; --size: 0.8rem">Go</span>
+    <span style="--x: 68%; --drift: -14px; --duration: 83s; --delay: -55s; --size: 0.72rem">λ</span>
+    <span style="--x: 79%; --drift: 24px;  --duration: 58s; --delay: -23s; --size: 0.9rem">SQL</span>
+    <span style="--x: 91%; --drift: -22px; --duration: 66s; --delay: -47s; --size: 0.66rem">O</span>
+  </div>
+
+  <div class="atmosphere" aria-hidden="true">
+    <span style="--x: 6%; --drift: 26px; --duration: 54s; --delay: -4s"></span>
+    <span style="--x: 18%; --drift: -18px; --duration: 68s; --delay: -22s"></span>
+    <span style="--x: 31%; --drift: 14px; --duration: 47s; --delay: -35s"></span>
+    <span style="--x: 46%; --drift: -24px; --duration: 61s; --delay: -12s"></span>
+    <span style="--x: 58%; --drift: 20px; --duration: 43s; --delay: -28s"></span>
+    <span style="--x: 71%; --drift: -12px; --duration: 66s; --delay: -50s"></span>
+    <span style="--x: 84%; --drift: 22px; --duration: 51s; --delay: -18s"></span>
+    <span style="--x: 93%; --drift: -20px; --duration: 58s; --delay: -38s"></span>
+  </div>
+
+  <!-- The only way into the portfolio is the owner's name. -->
+  <section class="terminal-container" id="terminalContainer" aria-label="Portfolio login terminal">
+    <div class="terminal-chrome">
+      <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>visitor@vembu-karthick: ~</span>
+      <span class="terminal-lock"><i></i> locked</span>
+    </div>
+    <div class="terminal-output" id="terminalOutput" aria-live="polite">
       <div class="line">
-        <img src="resources/heisenberg_icon.png" alt="Heisenberg" class="icon">
-        <span class="text">Say my name</span>
+        <img src="resources/heisenberg_icon_color_square.png" alt="Heisenberg" class="icon">
+        <span class="text typed">Say my name.</span>
       </div>
-      <div class="line input-line">
-        <img src="resources/person_icon.png" alt="User" class="icon">
-        <input type="text" id="userInput" autofocus autocomplete="off" spellcheck="false">
+      <form class="line input-line" id="terminalForm" autocomplete="off">
+        <img src="resources/person_icon_color.png" alt="" class="icon">
+        <span class="terminal-entry" aria-hidden="true"><span id="terminalEcho"></span><span class="terminal-cursor"></span></span>
+        <input type="text" id="userInput" class="terminal-hidden-input" aria-label="Type the name" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="terminalHint">
+      </form>
+    </div>
+    <div class="terminal-footer" id="terminalHint">
+      <span>one name · one session</span>
+      <span>press enter ↵</span>
+    </div>
+    <p class="noscript-note">JavaScript is required to unlock this portfolio.</p>
+  </section>
+
+  <main class="bio-container hidden" id="bioContainer" tabindex="-1">
+    <div class="portfolio-topbar">
+      <a class="topbar-brand" href="#home" data-nav="home" aria-label="Vembu Karthick, back to home">VK<span>_</span></a>
+      <div class="topbar-path" aria-hidden="true">
+        <span>~/portfolio</span><b id="currentSection">home</b>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" class="disco-toggle" id="discoToggle" role="switch" aria-checked="false" title="Toggle disco lights">
+          <span class="disco-switch" aria-hidden="true"><i></i></span>
+          <span class="disco-label">Disco</span>
+        </button>
+        <button type="button" class="quick-jump" id="commandOpen" aria-haspopup="dialog">
+          Quick jump <kbd id="commandShortcut">⌘ K</kbd>
+        </button>
       </div>
     </div>
+
+    <nav class="section-nav" aria-label="Portfolio sections">
+      <a href="#home" class="active" data-nav="home"><span>00</span><b>Home</b></a>
+      <a href="#profile" data-nav="profile"><span>01</span><b>Profile</b></a>
+      <a href="#experience" data-nav="experience"><span>02</span><b>Experience</b></a>
+      <a href="#skills" data-nav="skills"><span>03</span><b>Skills</b></a>
+      <a href="#projects" data-nav="projects"><span>04</span><b>Projects</b></a>
+      <a href="#education" data-nav="education"><span>05</span><b>Education</b></a>
+      <a href="#connect" data-nav="connect"><span>06</span><b>Connect</b></a>
+    </nav>
+
+    <section class="portfolio-section hero-section" id="home" data-section="home" aria-label="Introduction">
+      <div class="hero">
+        <figure class="hero-portrait">
+          <button type="button" class="portrait-trigger" id="portrait" aria-label="Activate the portrait easter egg" title="This is not just a portrait">
+            <span class="portrait-frame">
+              <img src="resources/avatar-pixel.svg" alt="Pixel-art portrait of Vembu Karthick in a black hat and jacket" decoding="async" width="640" height="640">
+            </span>
+          </button>
+          <figcaption>
+            <span class="caption-tag">Backend engineer</span>
+            <span class="caption-sub">Go · Python · Hugging Face</span>
+          </figcaption>
+        </figure>
+
+        <div class="periodic-name" id="nameBanner" title="Try double-clicking the banner">
+          <img src="resources/shadowed_banner.png" alt="" class="icon">
+        </div>
+
+        <div class="hero-copy">
+          <h1 class="hero-name">Vembu Karthick T</h1>
+          <p class="tagline">I build payment, data, storage, and workflow systems in Go and Python.</p>
+          <p class="hero-role">Backend &amp; Distributed Systems Engineer <span aria-hidden="true">·</span> AI Integration <span aria-hidden="true">·</span> Go <span aria-hidden="true">·</span> Python</p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#projects" data-nav="projects">Explore the builds <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Idempotent by design · Async by default · Observable in production · Go · Python · PostgreSQL · ClickHouse · Temporal · AWS · Redis · Docker · Kubernetes · AI integration · Clear communication · Ownership · Mentoring · Calm incident response · </span>
+          <span>Idempotent by design · Async by default · Observable in production · Go · Python · PostgreSQL · ClickHouse · Temporal · AWS · Redis · Docker · Kubernetes · AI integration · Clear communication · Ownership · Mentoring · Calm incident response · </span>
+        </div>
+      </div>
+
+      <ul class="stats" role="list">
+        <li><span class="stat-value" data-count="4" data-suffix="+">4+</span><span class="stat-label">years incl. internships</span></li>
+        <li><span class="stat-value" data-count="4">4</span><span class="stat-label">roles across 3 companies</span></li>
+        <li><span class="stat-value" data-count="5">5</span><span class="stat-label">public projects</span></li>
+      </ul>
+
+    </section>
+
+    <section class="portfolio-section profile-section" id="profile" data-section="profile" aria-labelledby="profileTitle">
+      <header class="section-heading">
+        <span class="section-index">01</span>
+        <div><p class="section-kicker">// system.profile</p><h2 id="profileTitle">Backend systems, from payment rails to cloud storage.</h2></div>
+        <span class="section-glyph" aria-hidden="true">⌁</span>
+      </header>
+      <div class="profile-copy">
+        <p>Backend engineer with <strong>3+ years of full-time experience</strong> (4+ including internships), building secure, scalable, high-throughput systems in <strong>Go and Python</strong> across fintech and SaaS. I work across API design, distributed and asynchronous workflows, database design, and AWS cloud infrastructure—with a strong focus on security, data protection, and production reliability.</p>
+        <p>I've debugged complex production issues, collaborated with cross-functional teams, and used AI-assisted tools to accelerate development. I enjoy solving hard engineering problems in global, product-driven teams.</p>
+        <p>My work spans <strong>payment and bill-payment systems, cloud storage, data integration, and CRM</strong>—from on-prem and hosted deployments to SaaS.</p>
+        <div class="profile-signature" aria-hidden="true"><span>while</span> (alive) { build(); measure(); improve(); }</div>
+      </div>
+    </section>
+
+    <section class="portfolio-section experience-section" id="experience" data-section="experience" aria-labelledby="experienceTitle">
+      <header class="section-heading">
+        <span class="section-index">02</span>
+        <div><p class="section-kicker">// var/log/experience</p><h2 id="experienceTitle">Three companies. Four chapters.</h2></div>
+        <span class="section-glyph" aria-hidden="true">⎇</span>
+      </header>
+      <div class="domain-strip" aria-label="Jump to a domain">
+        <button type="button" class="domain-chip" data-domain-target="tab-setu"><span>01</span><strong>Fintech · Payments</strong><small>BBPS · Settlement · Reconciliation</small></button>
+        <button type="button" class="domain-chip" data-domain-target="tab-zoho"><span>02</span><strong>SaaS · Cloud Storage</strong><small>WorkDrive · S3 · Sync</small></button>
+        <button type="button" class="domain-chip" data-domain-target="tab-informatica"><span>03</span><strong>Data · MDM</strong><small>On-prem · Hosted · SaaS</small></button>
+        <button type="button" class="domain-chip" data-domain-target="tab-zoho-intern"><span>04</span><strong>SaaS · CRM</strong><small>Zoho CRM · Java · MySQL</small></button>
+      </div>
+      <div class="experience-console">
+        <div class="experience-tabs" role="tablist" aria-label="Work experience" aria-orientation="vertical">
+          <button type="button" id="tab-setu" role="tab" aria-selected="true" aria-controls="panel-setu" data-job="setu"><span>01</span><strong>Setu</strong><small>SDE II</small><i aria-hidden="true">→</i></button>
+          <button type="button" id="tab-zoho" role="tab" aria-selected="false" aria-controls="panel-zoho" data-job="zoho" tabindex="-1"><span>02</span><strong>Zoho</strong><small>Member Technical Staff</small><i aria-hidden="true">→</i></button>
+          <button type="button" id="tab-informatica" role="tab" aria-selected="false" aria-controls="panel-informatica" data-job="informatica" tabindex="-1"><span>03</span><strong>Informatica</strong><small>Engineering Intern</small><i aria-hidden="true">→</i></button>
+          <button type="button" id="tab-zoho-intern" role="tab" aria-selected="false" aria-controls="panel-zoho-intern" data-job="zoho-intern" tabindex="-1"><span>04</span><strong>Zoho</strong><small>Summer Intern</small><i aria-hidden="true">→</i></button>
+        </div>
+        <div class="experience-panels">
+          <article class="experience-panel" id="panel-setu" role="tabpanel" aria-labelledby="tab-setu" tabindex="0">
+            <div class="job-company">
+              <img class="company-logo" src="resources/setu-logo.png" alt="Setu logo" width="38" height="38">
+              <div class="job-company-links">
+                <a class="company-link" href="https://setu.co" target="_blank" rel="noopener noreferrer">Setu ↗</a>
+                <span class="job-product">Bharat Connect (BBPS)</span>
+              </div>
+            </div>
+            <div class="job-meta"><span>SETU BY PINE LABS · BENGALURU</span><time>Aug 2026 — Present</time></div>
+            <h3>Software Development Engineer II</h3>
+            <p class="job-intro">Bharat Connect (BBPS) is an interoperable bill-payment network. I build the encryption, settlement and reconciliation systems behind it.</p>
+            <ul class="job-points">
+              <li>Led <strong>PII encryption and security hardening</strong> across two Bharat Connect payment platforms, implementing AES-GCM field-level encryption with AWS KMS envelope encryption across <strong>20+ tables and millions of rows</strong>.</li>
+              <li>Built core components of the <strong>settlement and reconciliation engine</strong>, including idempotent settlements and ledger postings, NPCI settlement-file ingestion from SFTP to S3, SQS-driven dispatch and retry mechanisms.</li>
+              <li>Built asynchronous report generation using <strong>Temporal and ClickHouse</strong>, moving heavy Excel/CSV exports off the API path and transactional PostgreSQL database.</li>
+              <li>Strengthened authentication, authorization, audit trails and secret handling across logs, S3 archives and report exports.</li>
+            </ul>
+            <div class="job-tags"><span>Go</span><span>AWS KMS</span><span>Temporal</span><span>ClickHouse</span><span>PostgreSQL</span></div>
+          </article>
+          <article class="experience-panel" id="panel-zoho" role="tabpanel" aria-labelledby="tab-zoho" tabindex="0" hidden>
+            <div class="job-company">
+              <img class="company-logo" src="resources/zoho-logo.png" alt="Zoho logo" width="38" height="38">
+              <div class="job-company-links">
+                <a class="company-link" href="https://www.zoho.com" target="_blank" rel="noopener noreferrer">Zoho ↗</a>
+                <span class="job-product">Zoho WorkDrive Sync</span>
+              </div>
+            </div>
+            <div class="job-meta"><span>ZOHO CORPORATION · CHENNAI</span><time>Nov 2023 — Aug 2026</time></div>
+            <h3>Member Technical Staff</h3>
+            <p class="job-intro">Zoho WorkDrive Sync keeps files in step across web, desktop and mobile. I built the sync APIs, large-file transfer pipeline and the desktop agent's auto-upgrade system.</p>
+            <ul class="job-points">
+              <li>Built backend APIs to bring new WorkDrive features to Sync, including REST APIs, request validation and event-driven workflows that synchronize file events across user devices and desktop clients.</li>
+              <li>Developed <strong>resumable multipart uploads and chunked downloads</strong> for large file transfers, with chunk handling, validation, asynchronous processing and status callbacks for reliable multi-GB transfers.</li>
+              <li>Designed an <strong>auto-upgrade system for controlled, large-scale releases</strong>, implementing APIs, Redis-based rollout throttling, upgrade tracking pipelines and alerting workflows with monitoring and rollback support.</li>
+              <li>Replaced a desktop-based authentication flow with a <strong>browser-based login system</strong> using secure token exchange and session management, reducing application size by <strong>50%</strong>.</li>
+              <li>Built a <strong>CPython extension</strong> connecting the desktop agent with OS-level APIs and implemented on-demand file downloads and sparse files.</li>
+            </ul>
+            <div class="job-tags"><span>Python</span><span>C/C++</span><span>Redis</span><span>REST</span><span>OS APIs</span></div>
+          </article>
+          <article class="experience-panel" id="panel-informatica" role="tabpanel" aria-labelledby="tab-informatica" tabindex="0" hidden>
+            <div class="job-company">
+              <img class="company-logo" src="resources/informatica-logo.png" alt="Informatica logo" width="38" height="38">
+              <div class="job-company-links">
+                <a class="company-link" href="https://www.informatica.com" target="_blank" rel="noopener noreferrer">Informatica ↗</a>
+                <span class="job-product">MDM (Master Data Management)</span>
+              </div>
+            </div>
+            <div class="job-meta"><span>INFORMATICA · BENGALURU</span><time>Sep 2022 — Nov 2023</time></div>
+            <h3>Engineering Intern</h3>
+            <p class="job-intro">Informatica MDM creates a trusted, matched-and-merged view of enterprise data. I automated ingestion, staging and match/merge workflows through its APIs.</p>
+            <ul class="job-points">
+              <li>Built Python automation using <strong>Informatica MDM APIs</strong> for data ingestion, staging and match-and-merge.</li>
+              <li>Improved throughput by <strong>15%</strong> through log analysis and SQL optimization.</li>
+            </ul>
+            <div class="job-tags"><span>Python</span><span>SQL</span><span>MDM</span><span>Automation</span></div>
+          </article>
+          <article class="experience-panel" id="panel-zoho-intern" role="tabpanel" aria-labelledby="tab-zoho-intern" tabindex="0" hidden>
+            <div class="job-company">
+              <img class="company-logo" src="resources/zoho-logo.png" alt="Zoho logo" width="38" height="38">
+              <div class="job-company-links">
+                <a class="company-link" href="https://www.zoho.com" target="_blank" rel="noopener noreferrer">Zoho ↗</a>
+                <a class="job-product" href="https://www.zoho.com/crm/" target="_blank" rel="noopener noreferrer">Zoho CRM ↗</a>
+              </div>
+            </div>
+            <div class="job-meta"><span>ZOHO · INTERNSHIP · CHENNAI · ON-SITE</span><time>Apr 2022 — May 2022 · 2 mos</time></div>
+            <h3>Summer Intern</h3>
+            <p class="job-intro">Trained in enterprise full stack development with Java Servlets, JSP, and MySQL, and built a ticket reservation system using those skills.</p>
+            <div class="job-tags"><span>Java Servlets</span><span>JSP</span><span>MySQL</span></div>
+          </article>
+        </div>
+      </div>
+      <div class="section-tools">
+        <button type="button" class="button-ghost" id="timelineToggle" aria-pressed="false">View as timeline</button>
+      </div>
+      <p class="interaction-hint section-hint">Use ← → on the role tabs, or click a team to open its log.</p>
+    </section>
+
+
+
+    <section class="portfolio-section skills-section" id="skills" data-section="skills" aria-labelledby="skillsTitle">
+      <header class="section-heading">
+        <span class="section-index">03</span>
+        <div><p class="section-kicker">// usr/local/stack</p><h2 id="skillsTitle">A toolkit with a reliability bias.</h2></div>
+        <span class="section-glyph" aria-hidden="true">⌬</span>
+      </header>
+      <div class="skill-filters" role="group" aria-label="Filter skills">
+        <button type="button" data-filter="all" aria-pressed="true">All modules</button>
+        <button type="button" data-filter="languages" aria-pressed="false">Languages</button>
+        <button type="button" data-filter="backend" aria-pressed="false">Backend</button>
+        <button type="button" data-filter="data" aria-pressed="false">Data</button>
+        <button type="button" data-filter="infra" aria-pressed="false">Infrastructure</button>
+      </div>
+      <div class="skills-console">
+        <div class="skill-cloud" id="skillCloud">
+          <button type="button" class="skill-token" data-category="languages" data-skill="Go" data-description="My primary tool for concurrent services, APIs and systems that need to stay understandable under load.">Go</button>
+          <button type="button" class="skill-token" data-category="languages" data-skill="Python" data-description="Used for backend services, automation, CPython extensions and turning operational chores into reliable tools.">Python</button>
+          <button type="button" class="skill-token" data-category="languages" data-skill="SQL" data-description="Schema design, query analysis and making data access patterns explicit.">SQL</button>
+          <button type="button" class="skill-token" data-category="languages" data-skill="JavaScript / TypeScript" data-description="For interactive interfaces, full-stack experiments and making backend systems easier to explore.">JavaScript / TypeScript</button>
+          <button type="button" class="skill-token" data-category="languages" data-skill="C / C++" data-description="Used close to the operating system for desktop agents and native integrations.">C / C++</button>
+          <button type="button" class="skill-token" data-category="backend" data-skill="Temporal" data-description="Durable execution for long-running workflows, retries and asynchronous report generation.">Temporal</button>
+          <button type="button" class="skill-token" data-category="backend" data-skill="Django REST Framework" data-description="Structured APIs, authentication and pragmatic backend development.">Django REST</button>
+          <button type="button" class="skill-token" data-category="backend" data-skill="Flask" data-description="Small, focused services and backend templates without unnecessary ceremony.">Flask</button>
+          <button type="button" class="skill-token" data-category="backend" data-skill="REST + OpenAPI" data-description="Clear contracts, validation and APIs designed for the people who consume them.">REST + OpenAPI</button>
+          <button type="button" class="skill-token" data-category="backend" data-skill="GORM + go-pg" data-description="Go data-access tooling for explicit models, queries and persistence workflows.">GORM + go-pg</button>
+          <button type="button" class="skill-token" data-category="data" data-skill="PostgreSQL" data-description="The dependable system of record: relational modeling, transactional workflows and pgvector experiments.">PostgreSQL</button>
+          <button type="button" class="skill-token" data-category="data" data-skill="ClickHouse" data-description="Columnar analytics for high-volume reporting without putting exports on the transactional path.">ClickHouse</button>
+          <button type="button" class="skill-token" data-category="data" data-skill="Redis" data-description="Caching, rollout throttling and fast coordination where the access pattern fits.">Redis</button>
+          <button type="button" class="skill-token" data-category="data" data-skill="MongoDB" data-description="Document storage for services and experiments that benefit from a flexible model.">MongoDB</button>
+          <button type="button" class="skill-token" data-category="data" data-skill="Elasticsearch" data-description="Search and retrieval as part of a broader data toolkit.">Elasticsearch</button>
+          <button type="button" class="skill-token" data-category="infra" data-skill="AWS" data-description="KMS, S3, SQS and the building blocks behind secure, event-driven systems.">AWS</button>
+          <button type="button" class="skill-token" data-category="infra" data-skill="Docker" data-description="Repeatable development and deployment environments.">Docker</button>
+          <button type="button" class="skill-token" data-category="infra" data-skill="Kubernetes" data-description="Container orchestration and the operational model around scalable services.">Kubernetes</button>
+          <button type="button" class="skill-token" data-category="infra" data-skill="Prometheus + Grafana" data-description="Metrics, dashboards and alerts that make system behavior visible.">Prometheus + Grafana</button>
+          <button type="button" class="skill-token" data-category="infra" data-skill="Linux + Shell" data-description="The everyday environment for debugging, automation and understanding what the system is really doing.">Linux + Shell</button>
+        </div>
+        <aside class="skill-readout" aria-live="polite">
+          <span>module.inspector</span>
+          <h3 id="skillName">Select a module</h3>
+          <p id="skillDescription">Filter the stack, then hover, focus or select a module. A particular three-module combination may wake the reactor.</p>
+          <code id="skillCommand">$ stack --inspect</code>
+        </aside>
+      </div>
+
+    </section>
+
+    <section class="portfolio-section projects-section" id="projects" data-section="projects" aria-labelledby="projectsTitle">
+      <header class="section-heading">
+        <span class="section-index">04</span>
+        <div><p class="section-kicker">// home/vembu/builds</p><h2 id="projectsTitle">Selected builds. Hood open.</h2></div>
+        <span class="section-glyph" aria-hidden="true">⌗</span>
+      </header>
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button type="button" data-project-filter="all" aria-pressed="true">All <span>05</span></button>
+        <button type="button" data-project-filter="ai" aria-pressed="false">AI + Data</button>
+        <button type="button" data-project-filter="backend" aria-pressed="false">Backend</button>
+        <button type="button" data-project-filter="cloud" aria-pressed="false">Cloud</button>
+        <button type="button" data-project-filter="experiment" aria-pressed="false">Experiments</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card" data-category="ai backend" data-template="case-semantic">
+          <div class="project-card-top"><span>CASE 001</span><span class="project-status">● public</span></div>
+          <div class="project-symbol" aria-hidden="true">⌕</div><h3>Semantic Document Search</h3>
+          <p>Vector-powered document retrieval with asynchronous embedding generation.</p>
+          <div class="project-stack"><span>Django</span><span>pgvector</span><span>Celery</span></div>
+          <div class="project-actions"><button type="button" class="case-open">Open case file <span>↗</span></button><a href="https://github.com/vembu-karthick/semantic-document-search" target="_blank" rel="noopener noreferrer" aria-label="Semantic Document Search repository">GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-category="backend" data-template="case-crud">
+          <div class="project-card-top"><span>CASE 002</span><span class="project-status">● public</span></div>
+          <div class="project-symbol" aria-hidden="true">⌗</div><h3>Template CRUD Service</h3>
+          <p>A compact authenticated service for user and template management.</p>
+          <div class="project-stack"><span>Flask</span><span>MongoDB</span><span>JWT</span></div>
+          <div class="project-actions"><button type="button" class="case-open">Open case file <span>↗</span></button><a href="https://github.com/vembu-karthick/flask-crud-template" target="_blank" rel="noopener noreferrer" aria-label="Template CRUD Service repository">GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-category="cloud backend" data-template="case-s3">
+          <div class="project-card-top"><span>CASE 003</span><span class="project-status">● public</span></div>
+          <div class="project-symbol" aria-hidden="true">☁</div><h3>Amazon S3 Bucket API</h3>
+          <p>A cloud storage service for object listing and access-control workflows.</p>
+          <div class="project-stack"><span>Java</span><span>Spring Boot</span><span>AWS</span></div>
+          <div class="project-actions"><button type="button" class="case-open">Open case file <span>↗</span></button><a href="https://github.com/vembu-karthick/AmazonS3-bucket-API" target="_blank" rel="noopener noreferrer" aria-label="Amazon S3 Bucket API repository">GitHub ↗</a></div>
+        </article>
+        <article class="project-card" data-category="experiment backend" data-template="case-scm">
+          <div class="project-card-top"><span>CASE 004</span><span class="project-status">● public</span></div>
+          <div class="project-symbol" aria-hidden="true">⑂</div><h3>Source Code Management</h3>
+          <p>A collaborative take on repositories, permissions and code review.</p>
+          <div class="project-stack"><span>MongoDB</span><span>Express</span><span>React</span><span>Node</span></div>
+          <div class="project-actions"><button type="button" class="case-open">Open case file <span>↗</span></button><a href="https://github.com/vembu-karthick/Source-Code-Management-System" target="_blank" rel="noopener noreferrer" aria-label="Source Code Management System repository">GitHub ↗</a></div>
+        </article>
+        <article class="project-card project-card-wide" data-category="experiment" data-template="case-wallet">
+          <div class="project-card-top"><span>CASE 005</span><span class="project-status">● public</span></div>
+          <div class="project-symbol" aria-hidden="true">⧗</div><h3>Time-Locked Wallet</h3>
+          <p>A Web3 experiment in making time part of the transaction.</p>
+          <div class="project-stack"><span>JavaScript</span><span>Solidity</span><span>Web3.js</span><span>MetaMask</span></div>
+          <div class="project-actions"><button type="button" class="case-open">Open case file <span>↗</span></button><a href="https://github.com/vembu-karthick/time-locked-wallet" target="_blank" rel="noopener noreferrer" aria-label="Time-Locked Wallet repository">GitHub ↗</a></div>
+        </article>
+      </div>
+      <p class="interaction-hint section-hint">Filter the archive, open a case file, or move your pointer across the cards.</p>
+    </section>
+
+    <section class="portfolio-section education-section" id="education" data-section="education" aria-labelledby="educationTitle">
+      <header class="section-heading">
+        <span class="section-index">05</span>
+        <div><p class="section-kicker">// boot/origin</p><h2 id="educationTitle">Where the loop began.</h2></div>
+        <span class="section-glyph" aria-hidden="true">△</span>
+      </header>
+      <div class="education-grid">
+        <article class="degree-card">
+          <div class="degree-badge" aria-hidden="true"><span>BE</span><small>CSE</small></div>
+          <div><p class="section-kicker">2019 — 2023</p><h3>Bachelor of Engineering in Computer Science and Engineering</h3><p>Bannari Amman Institute of Technology</p><small>Tamil Nadu, India</small></div>
+        </article>
+        <div class="learning-loop" aria-label="Interactive learning loop">
+          <div class="loop-head">
+            <span class="loop-label">learning_loop.sh</span>
+            <button type="button" class="lab-button" id="runLoop" aria-pressed="false">Run loop</button>
+          </div>
+          <div class="loop-steps">
+            <button type="button" data-loop="Build the smallest thing that tests the idea.">Build</button><i>→</i>
+            <button type="button" data-loop="Break it deliberately. The edge cases are where the lessons live.">Break</button><i>→</i>
+            <button type="button" data-loop="Measure what happened. Intuition gets better when it meets evidence.">Measure</button><i>→</i>
+            <button type="button" data-loop="Improve the system, then run the loop again.">Improve</button>
+          </div>
+          <p id="loopReadout" aria-live="polite">Four steps. No final iteration.</p>
+          <span class="loop-iteration" id="loopIteration">iteration 0</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-section connect-section" id="connect" data-section="connect" aria-labelledby="connectTitle">
+      <header class="section-heading">
+        <span class="section-index">06</span>
+        <div><p class="section-kicker">// dev/uplink</p><h2 id="connectTitle">Open a channel.</h2></div>
+        <span class="section-glyph" aria-hidden="true">↗</span>
+      </header>
+      <div class="connect-grid">
+        <div class="connect-main"><p class="connect-lede">Have a hard problem, a strange idea, or a system that needs to be more reliable?</p><a class="email-link" href="mailto:t.vembukarthick@gmail.com">t.vembukarthick@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="connect-actions"><button type="button" class="button-primary" id="copyEmail">Copy email</button><a class="button-ghost" href="https://www.linkedin.com/in/vembu-karthick" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button-ghost" href="https://drive.google.com/file/d/1nWrzqfY5qbHrRTKq2pDEc8znPCVdgQOM/view" target="_blank" rel="noopener noreferrer">View resume ↗</a></div>
+          <form class="transmission" id="transmissionForm">
+            <div class="transmission-head"><span>transmission.compose</span><span id="txSignal">signal: standby</span></div>
+            <input type="text" id="txName" name="name" maxlength="60" placeholder="Your name" aria-label="Your name" autocomplete="name">
+            <textarea id="txMessage" name="message" rows="3" maxlength="600" placeholder="A hard problem, a strange idea, or a system that needs to be more reliable…" aria-label="Your message"></textarea>
+            <div class="transmission-actions"><span id="txCount">0 / 600</span><button type="submit" class="button-primary">Compose email ↗</button></div>
+          </form>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/vembu-karthick" target="_blank" rel="noopener noreferrer"><span>01 / CODE</span><strong>GitHub</strong><i aria-hidden="true">↗</i></a>
+          <a href="https://www.linkedin.com/in/vembu-karthick" target="_blank" rel="noopener noreferrer"><span>02 / NETWORK</span><strong>LinkedIn</strong><i aria-hidden="true">↗</i></a>
+          <a href="https://leetcode.com/u/vembu_karthick/" target="_blank" rel="noopener noreferrer"><span>03 / PRACTICE</span><strong>LeetCode</strong><i aria-hidden="true">↗</i></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Build. Measure. Improve. Repeat.</span>
+      <span class="footer-meta"><span id="visitCount">visit #1</span><span id="localTime">Asia/Kolkata</span><button type="button" id="doNotPress">do not press</button></span>
+    </footer>
+  </main>
+
+  <dialog class="project-dialog" id="projectDialog" aria-label="Project case file">
+    <button type="button" class="dialog-close" data-close-dialog="projectDialog" aria-label="Close case file">esc ✕</button>
+    <div id="projectDialogContent"></div>
+  </dialog>
+
+  <dialog class="command-dialog" id="commandDialog" aria-labelledby="commandTitle">
+    <div class="command-head"><div><p>// quick_jump</p><h2 id="commandTitle">Where to next?</h2></div><button type="button" class="dialog-close" data-close-dialog="commandDialog" aria-label="Close quick jump">esc ✕</button></div>
+    <label class="command-search"><span aria-hidden="true">&gt;</span><input type="search" id="commandSearch" placeholder="Filter sections and actions…" autocomplete="off"></label>
+    <div class="command-list" id="commandList">
+      <button type="button" class="command-item" data-go="home" data-search="home intro hero"><span>00</span>Home <kbd>1</kbd></button>
+      <button type="button" class="command-item" data-go="profile" data-search="profile about principles"><span>01</span>Profile <kbd>2</kbd></button>
+      <button type="button" class="command-item" data-go="experience" data-search="experience work jobs setu zoho informatica"><span>02</span>Experience <kbd>3</kbd></button>
+      <button type="button" class="command-item" data-go="skills" data-search="skills stack technology go python"><span>03</span>Skills <kbd>4</kbd></button>
+      <button type="button" class="command-item" data-go="projects" data-search="projects builds code github"><span>04</span>Projects <kbd>5</kbd></button>
+      <button type="button" class="command-item" data-go="education" data-search="education college degree"><span>05</span>Education <kbd>6</kbd></button>
+      <button type="button" class="command-item" data-go="connect" data-search="connect contact email linkedin"><span>06</span>Connect <kbd>7</kbd></button>
+      <button type="button" class="command-item command-action" data-action="overdrive" data-search="overdrive theme reactor surprise"><span>↗</span>Toggle overdrive <kbd>O</kbd></button>
+      <button type="button" class="command-item command-action" data-action="matrix" data-search="matrix rain neo wake up red pill"><span>⌁</span>Enter the matrix</button>
+      <button type="button" class="command-item command-action" data-action="disco" data-search="disco party dance rhythm lights"><span>✦</span>Disco mode</button>
+      <button type="button" class="command-item command-action" data-action="zero-g" data-search="zero gravity float weightless"><span>⇡</span>Zero gravity</button>
+      <button type="button" class="command-item command-action" data-action="tour" data-search="guided tour walkthrough sections"><span>▶</span>Guided tour</button>
+      <button type="button" class="command-item command-action" data-action="copy" data-search="copy email clipboard contact"><span>@</span>Copy email</button>
+    </div>
+    <p class="command-empty" id="commandEmpty" hidden>No matching command.</p>
+    <div class="command-footer"><span>↑↓ navigate</span><span>enter select</span><span>esc close</span></div>
+  </dialog>
+
+
+
+  <template id="case-semantic">
+    <p class="dialog-kicker">CASE FILE 001 // AI + DATA</p><h2>Semantic Document Search</h2>
+    <p class="dialog-lede">A semantic search backend using vector embeddings and pgvector for similarity queries, with document uploads, text extraction, metadata storage and search APIs.</p>
+    <h3>Under the hood</h3><ul><li>Embedding generation runs asynchronously on Celery workers.</li><li>PostgreSQL and pgvector keep document metadata and vector retrieval together.</li><li>Django REST APIs expose upload and search workflows.</li></ul>
+    <div class="case-demo" data-demo="semantic">
+      <h3>Live sample · search the archive</h3>
+      <label class="demo-search"><span>query</span><input type="search" data-semantic-query placeholder="Try “payment retry” or “encryption”" autocomplete="off"></label>
+      <ul class="demo-results" data-semantic-results></ul>
+    </div>
+    <div class="dialog-stack"><span>Django</span><span>PostgreSQL</span><span>pgvector</span><span>Celery</span><span>Hugging Face</span></div>
+    <a class="dialog-repo" href="https://github.com/vembu-karthick/semantic-document-search" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+  </template>
+  <template id="case-crud">
+    <p class="dialog-kicker">CASE FILE 002 // BACKEND</p><h2>Template CRUD Service</h2>
+    <p class="dialog-lede">A backend service with JWT authentication, Bcrypt password hashing and REST APIs for user and template management.</p>
+    <h3>Under the hood</h3><ul><li>Token-based authentication protects service operations.</li><li>Bcrypt handles password hashing.</li><li>Flask and MongoDB keep the service compact and direct.</li></ul>
+    <div class="case-demo" data-demo="crud">
+      <h3>API playground</h3>
+      <div class="demo-inline"><button type="button" class="lab-button" data-crud-send>Send request</button><code data-crud-endpoint>GET /api/users</code></div>
+      <pre class="demo-output" data-crud-output>// response appears here</pre>
+    </div>
+    <div class="dialog-stack"><span>Flask</span><span>MongoDB</span><span>JWT</span><span>Bcrypt</span></div>
+    <a class="dialog-repo" href="https://github.com/vembu-karthick/flask-crud-template" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+  </template>
+  <template id="case-s3">
+    <p class="dialog-kicker">CASE FILE 003 // CLOUD</p><h2>Amazon S3 Bucket API</h2>
+    <p class="dialog-lede">A cloud storage service exposing REST endpoints for object listing and access-control management.</p>
+    <h3>Under the hood</h3><ul><li>Spring Boot exposes S3 operations through a REST interface.</li><li>Object listing makes bucket contents accessible to clients.</li><li>Access-control operations are part of the service surface.</li></ul>
+    <div class="case-demo" data-demo="s3">
+      <h3>Bucket inspector</h3>
+      <div class="demo-inline"><button type="button" class="lab-button" data-s3-list>List objects</button><code>s3://vk-portfolio-demo</code></div>
+      <pre class="demo-output" data-s3-output>// bucket is quiet</pre>
+    </div>
+    <div class="dialog-stack"><span>Java</span><span>Spring Boot</span><span>AWS S3</span></div>
+    <a class="dialog-repo" href="https://github.com/vembu-karthick/AmazonS3-bucket-API" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+  </template>
+  <template id="case-scm">
+    <p class="dialog-kicker">CASE FILE 004 // FULL STACK</p><h2>Source Code Management System</h2>
+    <p class="dialog-lede">A collaborative application for managing repositories, permissions, version history and code reviews.</p>
+    <h3>Under the hood</h3><ul><li>Repository and permission models support collaboration.</li><li>Version history and review workflows form the core product surface.</li><li>The MERN stack connects the client and API layers.</li></ul>
+    <div class="case-demo" data-demo="scm">
+      <h3>Commit graph</h3>
+      <div class="demo-inline"><button type="button" class="lab-button" data-scm-commit>Create commit</button><code>main</code></div>
+      <pre class="demo-output" data-scm-output>* 7f3a9c2 initial commit</pre>
+    </div>
+    <div class="dialog-stack"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+    <a class="dialog-repo" href="https://github.com/vembu-karthick/Source-Code-Management-System" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+  </template>
+  <template id="case-wallet">
+    <p class="dialog-kicker">CASE FILE 005 // WEB3 EXPERIMENT</p><h2>Time-Locked Wallet</h2>
+    <p class="dialog-lede">A decentralized application for locking digital assets until a specified time, using Web3.js and MetaMask.</p>
+    <h3>Under the hood</h3><ul><li>A Solidity contract encodes the time-lock behavior.</li><li>Web3.js connects the browser experience to the contract.</li><li>MetaMask handles the wallet interaction.</li></ul>
+    <div class="case-demo" data-demo="wallet">
+      <h3>Time-lock simulator</h3>
+      <div class="demo-inline demo-wallet-controls">
+        <button type="button" class="lab-button" data-lock-seconds="10">Lock 10s</button>
+        <button type="button" class="lab-button" data-lock-seconds="30">Lock 30s</button>
+        <button type="button" class="lab-button" data-unlock disabled>Unlock</button>
+      </div>
+      <p class="demo-countdown" data-wallet-status aria-live="polite">Choose a duration. Time is the only key.</p>
+    </div>
+    <div class="dialog-stack"><span>JavaScript</span><span>Solidity</span><span>Web3.js</span><span>MetaMask</span></div>
+    <a class="dialog-repo" href="https://github.com/vembu-karthick/time-locked-wallet" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+  </template>
+
+  <div class="haunt-overlay" id="hauntOverlay" hidden role="dialog" aria-modal="true" aria-label="System breach simulation">
+    <div class="haunt-noise" aria-hidden="true"></div>
+    <div class="haunt-ghost" aria-hidden="true">
+      <svg viewBox="0 0 200 240" focusable="false">
+        <path d="M100 8c-46 0-82 36-82 82v132l27-22 26 22 29-22 29 22 26-22 27 22V90c0-46-36-82-82-82z" fill="#d8e2d8"/>
+        <ellipse cx="70" cy="96" rx="13" ry="18" fill="#140606"/>
+        <ellipse cx="130" cy="96" rx="13" ry="18" fill="#140606"/>
+        <ellipse cx="70" cy="100" rx="5" ry="7" fill="#ff3b3b"/>
+        <ellipse cx="130" cy="100" rx="5" ry="7" fill="#ff3b3b"/>
+        <path d="M68 152c18-16 46-16 64 0-10 26-54 26-64 0z" fill="#140606"/>
+      </svg>
+    </div>
+    <div class="haunt-terminal" aria-hidden="true">
+      <p>root@unknown:~# trace intrusion</p>
+      <p>VISITOR LOCATED <span>●</span></p>
+      <p>ACCESSING CAMERA... <b>GRANTED</b></p>
+      <p>READING BROWSER HISTORY... <b>DONE</b></p>
+      <p class="haunt-warning">YOU WERE TOLD NOT TO PRESS IT.</p>
+    </div>
+    <button type="button" class="haunt-close" id="hauntClose">I should not have done that</button>
   </div>
 
-  <!-- Bio Section -->
-  <div class="bio-container hidden" id="bioContainer">
-    <!-- Breaking Bad Style Name -->
-    <!-- <div class="periodic-name">
-      <div class="element">V<span class="number">23</span></div>
-      <span class="plain">embu</span>&nbsp;
-      <div class="element">K<span class="number">19</span></div>
-      <span class="plain">arthick</span>
-      </div>  -->
-    <div class="periodic-name">
-      <img src="resources/shadowed_banner.png" alt="Heisenberg" class="icon">
-    </div>
-    <p class="tagline">"I am the one who codes."</p>
-
-    <h2>
-      <div class="element">Profile</div>
-    </h2>
-    <p>I am a Software Developer who enjoys building <b>performant Backend systems</b>, experimenting with <b>low-level features</b>, and crafting user-friendly applications from scratch. My focus is on solving real-world problems through elegant engineering, often working at the intersection of application and operating system.</p>
-
-    <h2>
-      <div class="element">Skills</div>
-    </h2>
-    <ul>
-      <li><b>Backend Engineering:</b> Python (Django, Flask), Java (Spring Boot), RESTful APIs</li>
-      <li><b>System Programming:</b> CPython, C++ for OS-level integration, Virtual File Systems (Windows Cloud Files API, FUSE)</li>
-      <li><b>Databases & Tools:</b> PostgreSQL (pgvector for Vector Search), MongoDB, AWS, Docker, Git, Linux, Celery.</li>
-      <li><b>Specialized Domains:</b> Master Data Management (Informatica C360, E360), Cloud Storage applications, Cross-platform app development (PyQt).</li>
-    </ul>
-    
-    <h2>
-      <div class="element">Experience</div>
-    </h2>
-
-    <h3>Member Technical Staff at Zoho Corporation <small> Nov 2023 – Present</small></h3>
-    <ul>
-      <li><b>Developed and Optimized Authentication System</b>
-          <ul>
-            <li>Engineered a Python-based, browser login flow to replace heavy <b>QtWebEngine</b>, <b>reducing the application size by 50%</b> and improving OS compatibility.</li>
-            <li>Built secure token exchange and session management APIs for consistent authentication across Windows, macOS, and Linux.</li>
-          </ul>
-      </li>
-            <li><b>Drove Linux Platform Expansion for Cross-Platform Desktop Sync Client</b>
-          <ul>
-            <li>Extended compatibility from Windows and macOS to <b>Linux distributions</b>, contributing to a major beta release that <b>drove a 20% increase in Linux user adoption</b>.</li>
-            <li>Successfully migrated the core file system component from <b>FUSE</b> to <b>python-fuse</b>, ensuring correct file system calls and event-processing logic.</li>
-            <li>Developed Python-based services for secure installation and auto-upgrade workflows.</li>
-          </ul>
-      </li>
-            <li><b>Re-engineered Core Synchronization and Filesystem Layer for Windows</b>
-          <ul>
-            <li>Replaced <b>Dokan</b> (third-party FUSE framework) with the native <b>Windows Cloud Files API</b>, resolving critical issues like File Explorer slowness and sync limitations.</li>
-            <li>Developed a <b>C++ CPython extension</b> for secure integration with OS-level APIs and implemented advanced sync features like <b>on-demand file access</b>.</li>
-            <li>Built scalable backend views for metadata management and conflict resolution, ensuring high reliability and performance validated against <b>9TB of enterprise-scale data testing</b>.</li>
-          </ul>
-      </li>
-    </ul>
-
-    <h3>Informatica <small>Aug 2022 – Aug 2023: Intern | Aug 2023 – Nov 2023: Apprentice</small></h3>
-    <ul>
-      <li><b>Automated Data Workflows and Enhanced Data Quality</b> – Developed Python scripts leveraging Informatica MDM APIs (<b>C360</b> and <b>E360</b>) to automate data loading and match & merge workflows, <b>improving master record throughput and data accuracy by 15%</b>.</li>
-      <li><b>Accelerated Development and Reliability</b> – Automated deployment and environment setup using Shell scripting and <b>Docker</b>, significantly accelerating issue reproduction and debugging.</li>
-      <li><b>Managed Critical Client Support</b> – Resolved an average of <b>20 client tickets/month</b> through workflow debugging, SQL-based fixes, and system optimization, directly improving deployment reliability.</li>
-    </ul>
-
-    <h2>
-      <div class="element">Education</div>
-    </h2>
-    <p>Bachelor of Engineering in Computer Science – Bannari Amman Institute of Technology <small>2019 – 2023</small></p>
-
-    <h2>
-      <div class="element">Projects</div>
-    </h2>
-    <ul>
-      <li>
-        <a href="https://github.com/vembu-karthick/semantic-document-search" target="_blank"><b>Semantic Document Search</b></a> – Advanced Retrieval System
-          <p>
-          A <b>Django</b> web application utilizing <b>Hugging Face</b> semantic embeddings and <b>PostgreSQL (pgvector)</b> for high-performance vector similarity search. The system features REST APIs and uses <b>Celery</b> for asynchronous background embedding generation, enabling efficient search across diverse file formats.
-        </p>
-      </li>
-          <li>
-        <a href="https://github.com/vembu-karthick/template-crud-service" target="_blank"><b>Template CRUD Service</b></a> – Secure Backend
-          <p>
-          A <b>Flask</b>-based backend service implemented with robust security, including <b>JWT authentication</b> and secure password management using <b>Bcrypt</b>. Developed RESTful APIs for user and template CRUD operations and deployed for public access.
-        </p>
-      </li>
-          <li>
-        <a href="https://github.com/vembu-karthick/AmazonS3-bucket-API" target="_blank"><b>AmazonS3-bucket-API</b></a> – Cloud Storage Service
-          <p>
-          A <b>Java + Spring Boot</b> backend service using the AWS SDK to expose REST API endpoints for object listing and Access Control List (ACL) management, complete with JSON parsing and error handling.
-        </p>
-      </li>
-          <li>
-        <a href="https://github.com/vembu-karthick/Source-Code-Management-System" target="_blank"><b>Source Code Management System</b></a> – DevTool / Collaboration Tool
-          <p>
-          A collaborative MERN stack application designed to help multiple users manage code repositories, permissions, version history, and basic code review workflows.
-        </p>
-      </li>
-      <li>
-        <a href="https://github.com/vembu-karthick/time-locked-wallet" target="_blank"><b>Time-Locked Wallet</b></a> – Blockchain DApp
-          <p>
-          Built using JavaScript and <b>Solidity</b> smart contracts, this DApp lets users lock digital assets until a predefined time. The front-end interacts with the blockchain via Web3.js and MetaMask, managing complex flows for deposit, locking, and timed withdrawal.
-        </p>
-      </li>
-    </ul>
-    <h2>
-      <div class="element">Connect</div>
-    </h2>
-    <p>Email: <a href="mailto:vembukarthick@gmail.com">vembukarthick@gmail.com</a></p>
-    <p>LinkedIn: <a href="https://linkedin.com/in/vembu-karthick" target="_blank" rel="noopener noreferrer">linkedin.com/in/vembu-karthick</a></p>
-    <p>GitHub: <a href="https://github.com/vembu-karthick" target="_blank" rel="noopener noreferrer">github.com/vembu-karthick</a></p>
-    <p>LeetCode: <a href="https://leetcode.com/u/vembu_karthick/" target="_blank" rel="noopener noreferrer">leetcode.com/u/vembu_karthick</a></p>    
-    <div class="resume-section">
-      <button onclick="viewResume()">
-        <i class="bb-icon flask"></i> View Resume
-      </button>
-      <button onclick="downloadResume()">
-        <i class="bb-icon download"></i> Download Resume
-      </button>
-    </div>
-  
-    <footer class="footer">All bad things must come to an end.</footer>
-  </div>
+  <canvas id="matrixRain" hidden aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
+  <script src="enhancements.js"></script>
 </body>
 </html>
