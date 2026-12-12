@@ -488,6 +488,7 @@ body.motion-enabled .periodic-name::after {
 
 .portrait-frame {
   position: relative;
+  display: block;
   aspect-ratio: 1;
   border-radius: 16px;
   overflow: hidden;
